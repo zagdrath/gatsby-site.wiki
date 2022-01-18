@@ -1,6 +1,9 @@
 ### Install Nvm
 `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.1/install.sh | bash`
 
+### Install node
+`nvm install node`
+
 ### Install Yarn
 `npm install --global yarn`
 
